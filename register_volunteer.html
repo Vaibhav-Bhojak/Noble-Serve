@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Registration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+        .bg-primary {
+            background-color: #181e36;
+        }
+        .btn-primary {
+            background-color: #c98b04;
+            color: white;
+        }
+        .btn-primary:hover {
+            background-color: #b07d03;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="min-h-screen flex items-center justify-center bg-primary py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-md w-full space-y-8 bg-white rounded-xl shadow-xl overflow-hidden" data-aos="fade-up">
+            <div class="bg-primary py-6 px-4 sm:px-6">
+                <div class="flex justify-center">
+                    <i data-feather="users" class="text-white w-12 h-12"></i>
+                </div>
+                <h2 class="mt-6 text-center text-3xl font-extrabold text-white">
+                    Volunteer Registration
+                </h2>
+                <p class="mt-2 text-center text-sm text-gray-200">
+                    Join our community and make a difference
+                </p>
+            </div>
+            <form class="px-8 pt-6 pb-8 mb-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-bold mb-2" for="fullname">
+                        Full Name
+                    </label>
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+                            <i data-feather="user" class="text-gray-400"></i>
+                        </span>
+                        <input class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="fullname" type="text" placeholder="John Doe">
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-bold mb-2" for="email">
+                        Email Address
+                    </label>
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+                            <i data-feather="mail" class="text-gray-400"></i>
+                        </span>
+                        <input class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="email" type="email" placeholder="john@example.com">
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-bold mb-2" for="phone">
+                        Phone Number
+                    </label>
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+                            <i data-feather="phone" class="text-gray-400"></i>
+                        </span>
+                        <input class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="phone" type="tel" placeholder="+1 (555) 123-4567">
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-bold mb-2" for="skills">
+                        Skills & Interests
+                    </label>
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+                            <i data-feather="tool" class="text-gray-400"></i>
+                        </span>
+                        <select class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="skills">
+                            <option disabled selected>Select your skills</option>
+                            <option>Teaching</option>
+                            <option>Medical</option>
+                            <option>Construction</option>
+                            <option>IT Support</option>
+                            <option>Event Planning</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block text-gray-700 text-sm font-bold mb-2" for="availability">
+                        Availability
+                    </label>
+                    <div class="grid grid-cols-2 gap-2">
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary">
+                            <span class="ml-2 text-gray-700">Weekdays</span>
+                        </label>
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary">
+                            <span class="ml-2 text-gray-700">Weekends</span>
+                        </label>
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary">
+                            <span class="ml-2 text-gray-700">Mornings</span>
+                        </label>
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary">
+                            <span class="ml-2 text-gray-700">Evenings</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="flex items-center justify-between">
+                    <button class="btn-primary font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline w-full transition duration-300" type="button">
+                       <a href="admin_volunteer.html" style="text-decoration: none;">Register as Volunteer</a>
+                    </button>
+                </div>
+                
+                <div class="text-center mt-4">
+                    <p class="text-gray-600 text-sm">
+                        Already registered? 
+                        <a href="#" class="text-primary font-bold hover:underline">Sign in here</a>
+                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <script>
+        AOS.init();
+        feather.replace();
+    </script>
+</body>
+</html>

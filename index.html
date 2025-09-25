@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NobleServe - Platform for Social Change</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .royal-gradient {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+        }
+        .gold-text {
+            background: linear-gradient(to right, #f1c40f, #f39c12, #e67e22);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .card-glass {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+    </style>
+</head>
+<body class="royal-gradient text-white min-h-screen">
+    <div id="vanta-bg" class="fixed inset-0 z-0"></div>
+    
+    <!-- Navigation -->
+    <nav class="relative z-10 bg-black bg-opacity-30 backdrop-filter backdrop-blur-lg">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold gold-text">NobleServe</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-white hover:text-yellow-300 transition">Home</a>
+                    <a href="organizations.html" class="text-white hover:text-yellow-300 transition">Organizations</a>
+                    <a href="volunteer.html" class="text-white hover:text-yellow-300 transition">Volunteer</a>
+                    <a href="login.html" class="bg-yellow-600 hover:bg-yellow-700 text-white px-4 py-2 rounded-lg transition">Login</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-white focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative z-10 py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 gold-text" data-aos="fade-down">Serve With Nobility</h1>
+            <p class="text-xl md:text-2xl mb-12 max-w-3xl mx-auto" data-aos="fade-down" data-aos-delay="200">
+                Connecting passionate volunteers with noble causes that shape our world
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4" data-aos="fade-up" data-aos-delay="400">
+                <a href="register_org.html" class="bg-yellow-600 hover:bg-yellow-700 text-white px-8 py-4 rounded-lg text-lg font-semibold transition">Register Organization</a>
+                <a href="register_volunteer.html" class="bg-transparent hover:bg-white hover:bg-opacity-10 text-white border border-white px-8 py-4 rounded-lg text-lg font-semibold transition">Join as Volunteer</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="relative z-10 py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 gold-text" data-aos="fade-down">Our Royal Features</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card-glass p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-yellow-400 mb-4">
+                        <i data-feather="award" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Verified Organizations</h3>
+                    <p class="text-gray-300">Only the most noble and verified organizations are allowed to showcase their causes on our platform.</p>
+                </div>
+                <div class="card-glass p-8 rounded-xl" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-yellow-400 mb-4">
+                        <i data-feather="users" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Volunteer Recognition</h3>
+                    <p class="text-gray-300">Earn badges, perks, and royal recognition for your contributions to noble causes.</p>
+                </div>
+                <div class="card-glass p-8 rounded-xl" data-aos="fade-up" data-aos-delay="600">
+                    <div class="text-yellow-400 mb-4">
+                        <i data-feather="bar-chart-2" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Impact Tracking</h3>
+                    <p class="text-gray-300">Track your organization's impact or your personal volunteering journey with detailed analytics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="relative z-10 py-20">
+        <div class="container mx-auto px-6">
+            <div class="card-glass p-8 md:p-12 rounded-xl">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div data-aos="fade-up" data-aos-delay="200">
+                        <div class="text-4xl md:text-6xl font-bold gold-text mb-2">250+</div>
+                        <div class="text-gray-300">Organizations</div>
+                    </div>
+                    <div data-aos="fade-up" data-aos-delay="400">
+                        <div class="text-4xl md:text-6xl font-bold gold-text mb-2">10K+</div>
+                        <div class="text-gray-300">Volunteers</div>
+                    </div>
+                    <div data-aos="fade-up" data-aos-delay="600">
+                        <div class="text-4xl md:text-6xl font-bold gold-text mb-2">500+</div>
+                        <div class="text-gray-300">Projects</div>
+                    </div>
+                    <div data-aos="fade-up" data-aos-delay="800">
+                        <div class="text-4xl md:text-6xl font-bold gold-text mb-2">1M+</div>
+                        <div class="text-gray-300">Lives Impacted</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative z-10 bg-black bg-opacity-50 py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#" class="text-2xl font-bold gold-text">NobleServe</a>
+                    <p class="text-gray-400 mt-2">Elevating social service to noble standards</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-yellow-300 transition"><i data-feather="twitter"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-yellow-300 transition"><i data-feather="facebook"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-yellow-300 transition"><i data-feather="instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-yellow-300 transition"><i data-feather="linkedin"></i></a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between">
+                <div class="text-gray-400 mb-4 md:mb-0">© 2023 NobleServe. All rights reserved.</div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-yellow-300 transition">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-yellow-300 transition">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-yellow-300 transition">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        VANTA.GLOBE({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0xf1c40f,
+            backgroundColor: 0x0f172a,
+            size: 0.8
+        });
+    </script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+    </script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

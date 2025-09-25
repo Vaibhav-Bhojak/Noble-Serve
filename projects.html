@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Profit Projects Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#181e36',
+                        secondary: '#c98b04',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-primary text-white shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <i data-feather="heart" class="text-secondary"></i>
+                    <span class="text-xl font-bold">NobleServe</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="admin_org.html" class="hover:text-secondary transition">Dashboard</a>
+                    <a href="#" class="hover:text-secondary transition">Donate</a>
+                    <a href="#" class="hover:text-secondary transition">About</a>
+                </div>
+                <button class="md:hidden">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-primary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6" data-aos="fade-up">Our Impactful Projects</h1>
+            <p class="text-xl max-w-2xl mx-auto mb-8" data-aos="fade-up" data-aos-delay="100">
+                Transforming lives through sustainable initiatives across India
+            </p>
+            <button class="bg-secondary hover:bg-yellow-700 text-white font-bold py-3 px-8 rounded-full transition transform hover:scale-105" data-aos="fade-up" data-aos-delay="200">
+                Donate Now
+            </button>
+        </div>
+    </header>
+
+    <!-- Projects Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-primary mb-4" data-aos="fade-up">Our Ongoing Projects</h2>
+                <div class="w-24 h-1 bg-secondary mx-auto mb-6" data-aos="fade-up" data-aos-delay="100"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                    Discover the meaningful work we're doing in communities across India
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden project-card transition duration-300" data-aos="fade-up">
+                    <img src="http://static.photos/education/640x360/1" alt="Project Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-secondary bg-opacity-20 text-secondary text-xs font-semibold px-3 py-1 rounded-full">Active</span>
+                            <span class="ml-auto text-gray-500 text-sm">Since 2018</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Shiksha Daan</h3>
+                        <p class="text-gray-600 mb-4">Providing quality education to underprivileged children in rural Maharashtra</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">500+ children impacted</span>
+                            <button class="bg-secondary hover:bg-yellow-700 text-white text-sm font-medium py-2 px-4 rounded transition">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden project-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/medical/640x360/2" alt="Project Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-secondary bg-opacity-20 text-secondary text-xs font-semibold px-3 py-1 rounded-full">Active</span>
+                            <span class="ml-auto text-gray-500 text-sm">Since 2016</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Aarogya Seva</h3>
+                        <p class="text-gray-600 mb-4">Mobile health clinics serving remote villages in Odisha</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">10,000+ patients treated</span>
+                            <button class="bg-secondary hover:bg-yellow-700 text-white text-sm font-medium py-2 px-4 rounded transition">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden project-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/agriculture/640x360/3" alt="Project Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-secondary bg-opacity-20 text-secondary text-xs font-semibold px-3 py-1 rounded-full">Active</span>
+                            <span class="ml-auto text-gray-500 text-sm">Since 2020</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Krishi Vikas</h3>
+                        <p class="text-gray-600 mb-4">Sustainable farming techniques for small farmers in Karnataka</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">250+ farmers trained</span>
+                            <button class="bg-secondary hover:bg-yellow-700 text-white text-sm font-medium py-2 px-4 rounded transition">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden project-card transition duration-300" data-aos="fade-up">
+                    <img src="http://static.photos/people/640x360/4" alt="Project Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-secondary bg-opacity-20 text-secondary text-xs font-semibold px-3 py-1 rounded-full">Active</span>
+                            <span class="ml-auto text-gray-500 text-sm">Since 2019</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Nari Shakti</h3>
+                        <p class="text-gray-600 mb-4">Empowering women through vocational training in Rajasthan</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">300+ women empowered</span>
+                            <button class="bg-secondary hover:bg-yellow-700 text-white text-sm font-medium py-2 px-4 rounded transition">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden project-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/construction/640x360/5" alt="Project Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-secondary bg-opacity-20 text-secondary text-xs font-semibold px-3 py-1 rounded-full">Active</span>
+                            <span class="ml-auto text-gray-500 text-sm">Since 2017</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Swachh Gaon</h3>
+                        <p class="text-gray-600 mb-4">Sanitation and clean water initiatives in Bihar villages</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">50+ villages transformed</span>
+                            <button class="bg-secondary hover:bg-yellow-700 text-white text-sm font-medium py-2 px-4 rounded transition">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden project-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/technology/640x360/6" alt="Project Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-secondary bg-opacity-20 text-secondary text-xs font-semibold px-3 py-1 rounded-full">Active</span>
+                            <span class="ml-auto text-gray-500 text-sm">Since 2021</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Digital Saksharta</h3>
+                        <p class="text-gray-600 mb-4">Digital literacy programs for youth in urban slums</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">1,200+ youth trained</span>
+                            <button class="bg-secondary hover:bg-yellow-700 text-white text-sm font-medium py-2 px-4 rounded transition">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12" data-aos="fade-up">
+                <button class="bg-primary hover:bg-blue-900 text-white font-medium py-3 px-8 rounded-full border border-primary hover:border-blue-900 transition">
+                    View All Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Our Impact in Numbers</h2>
+                <div class="w-24 h-1 bg-secondary mx-auto" data-aos="fade-up" data-aos-delay="100"></div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-6" data-aos="fade-up">
+                    <div class="text-4xl font-bold text-secondary mb-2">25+</div>
+                    <div class="text-gray-300">Projects</div>
+                </div>
+                <div class="p-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-4xl font-bold text-secondary mb-2">15</div>
+                    <div class="text-gray-300">States</div>
+                </div>
+                <div class="p-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-4xl font-bold text-secondary mb-2">50K+</div>
+                    <div class="text-gray-300">Lives Impacted</div>
+                </div>
+                <div class="p-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-4xl font-bold text-secondary mb-2">200+</div>
+                    <div class="text-gray-300">Volunteers</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-primary mb-6" data-aos="fade-up">Join Our Mission</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto mb-8" data-aos="fade-up" data-aos-delay="100">
+                Your support can help us reach more communities and create lasting change
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <button class="bg-secondary hover:bg-yellow-700 text-white font-medium py-3 px-8 rounded-full transition transform hover:scale-105" data-aos="fade-up" data-aos-delay="200">
+                    Donate Now
+                </button>
+                <button class="bg-white hover:bg-gray-200 text-primary font-medium py-3 px-8 rounded-full border border-primary transition transform hover:scale-105" data-aos="fade-up" data-aos-delay="300">
+                    Volunteer
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="heart" class="text-secondary"></i>
+                        <span class="text-xl font-bold">NobleServe</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        Committed to creating sustainable change in communities across India.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-secondary transition"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-secondary transition"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-secondary transition"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-secondary transition"><i data-feather="linkedin"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-secondary transition">Home</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-secondary transition">About Us</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-secondary transition">Projects</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-secondary transition">Get Involved</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact Us</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-start space-x-2">
+                            <i data-feather="map-pin" class="mt-1 text-secondary"></i>
+                            <span class="text-gray-300">123 Seva Marg, Mumbai 400001</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i data-feather="mail" class="mt-1 text-secondary"></i>
+                            <span class="text-gray-300">contact@nobleserve.org</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i data-feather="phone" class="mt-1 text-secondary"></i>
+                            <span class="text-gray-300">+91 98765 43210</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Newsletter</h3>
+                    <p class="text-gray-300 mb-4">
+                        Subscribe to our newsletter for updates on our projects and impact.
+                    </p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="bg-white bg-opacity-10 text-white px-4 py-2 rounded-l focus:outline-none focus:ring-2 focus:ring-secondary w-full">
+                        <button class="bg-secondary hover:bg-yellow-700 text-white px-4 py-2 rounded-r">
+                            <i data-feather="send"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 NobleServe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>

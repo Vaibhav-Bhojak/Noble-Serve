@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Your Non-Profit Organization</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f1729',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .form-input:focus {
+            border-color: #0f1729;
+            box-shadow: 0 0 0 3px rgba(15, 23, 41, 0.2);
+        }
+        .btn-primary {
+            background-color: #0f1729;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #1e293b;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-primary text-white py-6 shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <h1 class="text-2xl font-bold">NobleServe</h1>
+                </div>
+                <nav>
+                    <ul class="flex space-x-6">
+                        <li><a href="index.html" class="hover:text-gray-300">Home</a></li>
+                        <li><a href="#" class="hover:text-gray-300">About</a></li>
+                        <li><a href="#" class="hover:text-gray-300">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-blue-900 text-white py-16">
+        <div class="container mx-auto px-4 text-center" data-aos="fade-up">
+            <h2 class="text-4xl font-bold mb-4">Register Your Non-Profit Organization</h2>
+            <p class="text-xl max-w-2xl mx-auto mb-8">Join our network of changemakers and amplify your impact today.</p>
+            <a href="#registration" class="btn-primary text-white font-semibold py-3 px-8 rounded-lg inline-block shadow-lg">Get Started</a>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="registration" class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="bg-white rounded-xl shadow-xl overflow-hidden" data-aos="fade-up">
+                <div class="bg-primary text-white py-4 px-6">
+                    <h3 class="text-xl font-semibold">Organization Registration</h3>
+                </div>
+                <form class="p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Organization Info -->
+                        <div class="col-span-2">
+                            <h4 class="text-lg font-medium text-primary mb-4">Organization Information</h4>
+                        </div>
+                        <div>
+                            <label for="org-name" class="block text-sm font-medium text-gray-700 mb-1">Organization Name*</label>
+                            <input type="text" id="org-name" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                        </div>
+                        <div>
+                            <label for="org-type" class="block text-sm font-medium text-gray-700 mb-1">Organization Type*</label>
+                            <select id="org-type" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                                <option value="">Select type</option>
+                                <option value="charity">Charity</option>
+                                <option value="foundation">Foundation</option>
+                                <option value="association">Association</option>
+                                <option value="ngo">NGO</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="tax-id" class="block text-sm font-medium text-gray-700 mb-1">Tax ID Number*</label>
+                            <input type="text" id="tax-id" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                        </div>
+                        <div>
+                            <label for="founding-date" class="block text-sm font-medium text-gray-700 mb-1">Founding Date*</label>
+                            <input type="date" id="founding-date" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                        </div>
+                        <div class="col-span-2">
+                            <label for="mission" class="block text-sm font-medium text-gray-700 mb-1">Mission Statement*</label>
+                            <textarea id="mission" rows="3" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" ></textarea>
+                        </div>
+
+                        <!-- Contact Info -->
+                        <div class="col-span-2 mt-6">
+                            <h4 class="text-lg font-medium text-primary mb-4">Contact Information</h4>
+                        </div>
+                        <div>
+                            <label for="contact-name" class="block text-sm font-medium text-gray-700 mb-1">Contact Person*</label>
+                            <input type="text" id="contact-name" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                        </div>
+                        <div>
+                            <label for="contact-role" class="block text-sm font-medium text-gray-700 mb-1">Role*</label>
+                            <input type="text" id="contact-role" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email*</label>
+                            <input type="email" id="email" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone*</label>
+                            <input type="tel" id="phone" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                        </div>
+                        <div class="col-span-2">
+                            <label for="address" class="block text-sm font-medium text-gray-700 mb-1">Address*</label>
+                            <input type="text" id="address" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                        </div>
+                        <div>
+                            <label for="city" class="block text-sm font-medium text-gray-700 mb-1">City*</label>
+                            <input type="text" id="city" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                        </div>
+                        <div>
+                            <label for="country" class="block text-sm font-medium text-gray-700 mb-1">Country*</label>
+                            <select id="country" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                                <option value="">Select country</option>
+                                <option value="US">United States</option>
+                                <option value="UK">United Kingdom</option>
+                                <option value="CA">Canada</option>
+                                <option value="AU">Australia</option>
+                                <!-- More countries can be added -->
+                            </select>
+                        </div>
+                        <div>
+                            <label for="zip" class="block text-sm font-medium text-gray-700 mb-1">Zip/Postal Code*</label>
+                            <input type="text" id="zip" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" >
+                        </div>
+
+                        <!-- Additional Info -->
+                        <div class="col-span-2 mt-6">
+                            <h4 class="text-lg font-medium text-primary mb-4">Additional Information</h4>
+                        </div>
+                        <div class="col-span-2">
+                            <label for="website" class="block text-sm font-medium text-gray-700 mb-1">Website (if any)</label>
+                            <input type="url" id="website" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none">
+                        </div>
+                        <div class="col-span-2">
+                            <label for="social" class="block text-sm font-medium text-gray-700 mb-1">Social Media Links (comma separated)</label>
+                            <input type="text" id="social" class="form-input w-full px-4 py-2 border rounded-lg focus:outline-none" placeholder="e.g., https://facebook.com/yourpage, https://twitter.com/yourhandle">
+                        </div>
+                        <div class="col-span-2">
+                            <label class="inline-flex items-center">
+                                <input type="checkbox" class="form-checkbox text-primary rounded" >
+                                <span class="ml-2 text-sm text-gray-700">I certify that the information provided is accurate and I agree to the <a href="#" class="text-primary hover:underline">Terms of Service</a> and <a href="#" class="text-primary hover:underline">Privacy Policy</a>.</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 flex justify-end">
+                        <button class="btn-primary text-white font-semibold py-3 px-8 rounded-lg shadow-lg flex items-center">
+                            <a href="admin_org.html" style="text-decoration: none;"> Submit</a>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-primary mb-12">Why Register With Us?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow" data-aos="fade-up">
+                    <div class="text-primary mb-4">
+                        <i data-feather="globe" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Global Visibility</h3>
+                    <p class="text-gray-600">Increase your organization's visibility to potential donors and volunteers worldwide.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-primary mb-4">
+                        <i data-feather="dollar-sign" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Funding Opportunities</h3>
+                    <p class="text-gray-600">Access exclusive grant opportunities and funding resources available only to registered organizations.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-primary mb-4">
+                        <i data-feather="users" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Community Network</h3>
+                    <p class="text-gray-600">Connect with other non-profits to share resources, knowledge, and collaborate on projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">What Our Partners Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl" data-aos="fade-right">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-white bg-opacity-20 flex items-center justify-center mr-4">
+                            <i data-feather="user" class="text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Aniket Sharma</h4>
+                            <p class="text-sm opacity-80">Hope Foundation</p>
+                        </div>
+                    </div>
+                    <p class="italic">"Registering with NonProfit Connect helped us secure three major grants in our first year. The platform is incredibly user-friendly and the support team is always responsive."</p>
+                </div>
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl" data-aos="fade-left">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-white bg-opacity-20 flex items-center justify-center mr-4">
+                            <i data-feather="user" class="text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Rahul Sharma</h4>
+                            <p class="text-sm opacity-80">Green Earth Initiative</p>
+                        </div>
+                    </div>
+                    <p class="italic">"The networking opportunities through this platform have been invaluable. We've formed partnerships with three other organizations working on similar environmental causes."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-primary mb-6">Ready to Make a Difference?</h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto mb-8">Join thousands of non-profit organizations already benefiting from our platform.</p>
+            <a href="#registration" class="btn-primary text-white font-semibold py-3 px-8 rounded-lg inline-block shadow-lg">Register Your Organization Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-5">
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+                <p>© 2023 NobleServe. All rights reserved.</p>
+            </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Profit Work Listings</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#181e36',
+                        accent: '#c98b04',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .form-input {
+            transition: all 0.3s ease;
+        }
+        .form-input:focus {
+            box-shadow: 0 0 0 3px rgba(201, 139, 4, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <header class="bg-primary text-white py-6 shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <h1 class="text-2xl font-bold">SevaConnect</h1>
+                <nav>
+                    <ul class="flex space-x-6">
+                        <li><a href="admin_org.html" class="hover:text-accent transition">Dashboard</a></li>
+                        <li><a href="#" class="hover:text-accent transition">About</a></li>
+                        <li><a href="#" class="hover:text-accent transition">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-md overflow-hidden" data-aos="fade-up">
+            <div class="bg-primary p-6">
+                <h2 class="text-2xl font-bold text-white">List Your Upcoming Work</h2>
+                <p class="text-gray-200 mt-2">Help volunteers find your organization's upcoming initiatives</p>
+            </div>
+
+            <form class="p-6 space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="org-name" class="block text-sm font-medium text-gray-700 mb-1">Organization Name</label>
+                        <input type="text" id="org-name" class="w-full px-4 py-2 rounded-lg border border-gray-300 form-input focus:border-accent" placeholder="Enter organization name">
+                    </div>
+                    <div>
+                        <label for="contact" class="block text-sm font-medium text-gray-700 mb-1">Contact Person</label>
+                        <input type="text" id="contact" class="w-full px-4 py-2 rounded-lg border border-gray-300 form-input focus:border-accent" placeholder="Contact person name">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="event-name" class="block text-sm font-medium text-gray-700 mb-1">Event/Work Name</label>
+                    <input type="text" id="event-name" class="w-full px-4 py-2 rounded-lg border border-gray-300 form-input focus:border-accent" placeholder="e.g. Village Education Drive">
+                </div>
+
+                <div>
+                    <label for="description" class="block text-sm font-medium text-gray-700 mb-1">Description</label>
+                    <textarea id="description" rows="4" class="w-full px-4 py-2 rounded-lg border border-gray-300 form-input focus:border-accent" placeholder="Describe the work in detail..."></textarea>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div>
+                        <label for="location" class="block text-sm font-medium text-gray-700 mb-1">Location</label>
+                        <input type="text" id="location" class="w-full px-4 py-2 rounded-lg border border-gray-300 form-input focus:border-accent" placeholder="City/Village">
+                    </div>
+                    <div>
+                        <label for="date" class="block text-sm font-medium text-gray-700 mb-1">Date</label>
+                        <input type="date" id="date" class="w-full px-4 py-2 rounded-lg border border-gray-300 form-input focus:border-accent">
+                    </div>
+                    <div>
+                        <label for="time" class="block text-sm font-medium text-gray-700 mb-1">Time</label>
+                        <input type="time" id="time" class="w-full px-4 py-2 rounded-lg border border-gray-300 form-input focus:border-accent">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="volunteers" class="block text-sm font-medium text-gray-700 mb-1">Volunteers Needed</label>
+                    <input type="number" id="volunteers" class="w-full px-4 py-2 rounded-lg border border-gray-300 form-input focus:border-accent" placeholder="Number of volunteers required">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Skills Required</label>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="rounded text-accent focus:ring-accent">
+                            <span class="ml-2">Teaching</span>
+                        </label>
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="rounded text-accent focus:ring-accent">
+                            <span class="ml-2">Medical</span>
+                        </label>
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="rounded text-accent focus:ring-accent">
+                            <span class="ml-2">Construction</span>
+                        </label>
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="rounded text-accent focus:ring-accent">
+                            <span class="ml-2">Art/Craft</span>
+                        </label>
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="rounded text-accent focus:ring-accent">
+                            <span class="ml-2">Cooking</span>
+                        </label>
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="rounded text-accent focus:ring-accent">
+                            <span class="ml-2">Driving</span>
+                        </label>
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="rounded text-accent focus:ring-accent">
+                            <span class="ml-2">Translation</span>
+                        </label>
+                        <label class="inline-flex items-center">
+                            <input type="checkbox" class="rounded text-accent focus:ring-accent">
+                            <span class="ml-2">Other</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="pt-4">
+                    <button type="submit" class="w-full bg-accent hover:bg-yellow-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300 flex items-center justify-center">
+                        <i data-feather="upload" class="mr-2"></i>
+                        <a href="admin_org.html" style="text-decoration: none;">Submit Listing</a>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <div class="max-w-4xl mx-auto mt-12" data-aos="fade-up">
+            <h3 class="text-xl font-semibold text-primary mb-6">Recent Listings</h3>
+            
+            <div class="space-y-4">
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-md transition">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="font-bold text-lg">Mid-Day Meal Program</h4>
+                            <p class="text-gray-600">Akshaya Patra Foundation</p>
+                        </div>
+                        <span class="bg-primary text-white text-xs px-3 py-1 rounded-full">Bengaluru</span>
+                    </div>
+                    <p class="mt-2 text-gray-700">Providing nutritious meals to school children in underserved communities. Volunteers needed for meal preparation and distribution.</p>
+                    <div class="mt-4 flex items-center text-sm text-gray-500">
+                        <i data-feather="calendar" class="w-4 h-4 mr-1"></i>
+                        <span>15 Nov 2023 | 9:00 AM</span>
+                        <span class="mx-2">•</span>
+                        <i data-feather="users" class="w-4 h-4 mr-1"></i>
+                        <span>12 volunteers needed</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-md transition">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="font-bold text-lg">Rural Health Camp</h4>
+                            <p class="text-gray-600">Swasthya Seva Foundation</p>
+                        </div>
+                        <span class="bg-primary text-white text-xs px-3 py-1 rounded-full">Uttar Pradesh</span>
+                    </div>
+                    <p class="mt-2 text-gray-700">Free medical checkup camp in rural villages. Doctors, nurses and volunteers needed for registration and support.</p>
+                    <div class="mt-4 flex items-center text-sm text-gray-500">
+                        <i data-feather="calendar" class="w-4 h-4 mr-1"></i>
+                        <span>20 Nov 2023 | 8:00 AM</span>
+                        <span class="mx-2">•</span>
+                        <i data-feather="users" class="w-4 h-4 mr-1"></i>
+                        <span>8 volunteers needed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-primary text-white py-8 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <h3 class="text-xl font-bold">SevaConnect</h3>
+                    <p class="text-gray-300 mt-1">Connecting volunteers with meaningful opportunities</p>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-accent transition"><i data-feather="facebook"></i></a>
+                    <a href="#" class="hover:text-accent transition"><i data-feather="twitter"></i></a>
+                    <a href="#" class="hover:text-accent transition"><i data-feather="instagram"></i></a>
+                    <a href="#" class="hover:text-accent transition"><i data-feather="linkedin"></i></a>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-300 text-sm">
+                <p>© 2023 SevaConnect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>

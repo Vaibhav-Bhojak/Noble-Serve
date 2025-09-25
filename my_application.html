@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#181e36',
+                        secondary: '#c98b04',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <!-- Navbar -->
+    <nav class="bg-primary text-white shadow-lg">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <i data-feather="heart" class="text-secondary"></i>
+                    <span class="text-xl font-bold">NobleServe</span>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <a href="admin_volunteer.html" class="hover:text-secondary transition">Dashboard</a>
+                    <a href="#" class="hover:text-secondary transition">Opportunities</a>
+                    <a href="#" class="hover:text-secondary transition">Profile</a>
+                    <div class="flex items-center space-x-2">
+                        <img src="http://static.photos/people/200x200/42" alt="Profile" class="w-8 h-8 rounded-full">
+                        <span>Aniket Sharma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <div class="flex justify-between items-center mb-8">
+            <h1 class="text-3xl font-bold text-primary">Your Volunteer Applications</h1>
+            <button class="bg-secondary text-white px-6 py-2 rounded-lg hover:bg-opacity-90 transition flex items-center space-x-2">
+                <i data-feather="plus"></i>
+                <a href="surff_projects.html" style="text-decoration: none;"><span>Find New Opportunities</span></a>
+            </button>
+        </div>
+
+        <!-- Application Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Card 1 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover" data-aos="fade-up">
+                <img src="http://static.photos/education/640x360/1" alt="Organization" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-semibold text-primary">Teach For India</h3>
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full">Approved</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Teaching underprivileged children in Mumbai slums</p>
+                    <div class="flex items-center text-sm text-gray-500 mb-4">
+                        <i data-feather="calendar" class="mr-2"></i>
+                        <span>15 Jan - 30 Mar 2024</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <button class="bg-secondary text-white px-4 py-2 rounded-lg hover:bg-opacity-90 transition">
+                            View Details
+                        </button>
+                        <div class="flex space-x-2">
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="message-square"></i>
+                            </button>
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="share-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="100">
+                <img src="http://static.photos/medical/640x360/2" alt="Organization" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-semibold text-primary">Goonj Foundation</h3>
+                        <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full">Pending</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Distributing relief materials in flood-affected areas</p>
+                    <div class="flex items-center text-sm text-gray-500 mb-4">
+                        <i data-feather="calendar" class="mr-2"></i>
+                        <span>1 Feb - 15 Apr 2024</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <button class="bg-secondary text-white px-4 py-2 rounded-lg hover:bg-opacity-90 transition">
+                            View Details
+                        </button>
+                        <div class="flex space-x-2">
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="message-square"></i>
+                            </button>
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="share-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="200">
+                <img src="http://static.photos/nature/640x360/3" alt="Organization" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-semibold text-primary">Sankalp Foundation</h3>
+                        <span class="bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full">Rejected</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Tree plantation drive in urban areas</p>
+                    <div class="flex items-center text-sm text-gray-500 mb-4">
+                        <i data-feather="calendar" class="mr-2"></i>
+                        <span>10 Dec - 20 Dec 2023</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <button class="bg-secondary text-white px-4 py-2 rounded-lg hover:bg-opacity-90 transition">
+                            View Details
+                        </button>
+                        <div class="flex space-x-2">
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="message-square"></i>
+                            </button>
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="share-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover" data-aos="fade-up">
+                <img src="http://static.photos/food/640x360/4" alt="Organization" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-semibold text-primary">Akshaya Patra</h3>
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full">Completed</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Mid-day meal program for school children</p>
+                    <div class="flex items-center text-sm text-gray-500 mb-4">
+                        <i data-feather="calendar" class="mr-2"></i>
+                        <span>1 Sep - 30 Nov 2023</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <button class="bg-secondary text-white px-4 py-2 rounded-lg hover:bg-opacity-90 transition">
+                            View Details
+                        </button>
+                        <div class="flex space-x-2">
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="message-square"></i>
+                            </button>
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="share-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="100">
+                <img src="http://static.photos/people/640x360/5" alt="Organization" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-semibold text-primary">Uday Foundation</h3>
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Ongoing</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Supporting children with disabilities</p>
+                    <div class="flex items-center text-sm text-gray-500 mb-4">
+                        <i data-feather="calendar" class="mr-2"></i>
+                        <span>15 Jan - Ongoing</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <button class="bg-secondary text-white px-4 py-2 rounded-lg hover:bg-opacity-90 transition">
+                            View Details
+                        </button>
+                        <div class="flex space-x-2">
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="message-square"></i>
+                            </button>
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="share-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="200">
+                <img src="http://static.photos/education/640x360/6" alt="Organization" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-semibold text-primary">Pratham Education</h3>
+                        <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full">Invited</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Digital literacy program for rural women</p>
+                    <div class="flex items-center text-sm text-gray-500 mb-4">
+                        <i data-feather="calendar" class="mr-2"></i>
+                        <span>1 Mar - 30 May 2024</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <button class="bg-secondary text-white px-4 py-2 rounded-lg hover:bg-opacity-90 transition">
+                            Respond
+                        </button>
+                        <div class="flex space-x-2">
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="message-square"></i>
+                            </button>
+                            <button class="p-2 text-primary hover:text-secondary transition">
+                                <i data-feather="share-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-8 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">NobleServe</h3>
+                    <p class="text-gray-300">Connecting volunteers with meaningful opportunities to serve communities across India.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-secondary transition">About Us</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-secondary transition">Volunteer Opportunities</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-secondary transition">Success Stories</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-secondary transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Organizations</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-secondary transition">Register Your NGO</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-secondary transition">Post Opportunities</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-secondary transition">Resources</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Connect With Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-secondary transition"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-secondary transition"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-secondary transition"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-secondary transition"><i data-feather="linkedin"></i></a>
+                    </div>
+                    <div class="mt-4">
+                        <p class="text-gray-300">Email: info@nobleserve.in</p>
+                        <p class="text-gray-300">Phone: +91 9876543210</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-400">
+                <p>© 2023 SevaConnect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init();
+        feather.replace();
+    </script>
+</body>
+</html>
