@@ -1,0 +1,12 @@
+.element::-webkit-scrollbar {
+    display: none;
+  }
+  .element {
+    scrollbar-width: none;
+  }
+  .element {
+    -ms-overflow-style: none;
+  }
+  .element {
+    overflow: hidden;
+  }

@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Volunteer Registration</title>
+    <link rel="icon" type="image/x-icon" href="https:/static.photos/minimal/200x200/89">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/feather-icons"></script>
     <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
@@ -36,7 +37,7 @@
                     Join our community and make a difference
                 </p>
             </div>
-            <form class="px-8 pt-6 pb-8 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <form class="px-8 pt-6 pb-8 mb-4" data-aos="fade-up" data-aos-delay="100" action="register_volunteer.php" method="POST">
                 <div class="mb-4">
                     <label class="block text-gray-700 text-sm font-bold mb-2" for="fullname">
                         Full Name
@@ -45,7 +46,7 @@
                         <span class="absolute inset-y-0 left-0 flex items-center pl-3">
                             <i data-feather="user" class="text-gray-400"></i>
                         </span>
-                        <input class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="fullname" type="text" placeholder="John Doe">
+                        <input class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="fullname" name="fullname" type="text" placeholder="John Doe" required>
                     </div>
                 </div>
                 
@@ -57,7 +58,7 @@
                         <span class="absolute inset-y-0 left-0 flex items-center pl-3">
                             <i data-feather="mail" class="text-gray-400"></i>
                         </span>
-                        <input class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="email" type="email" placeholder="john@example.com">
+                        <input class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="email" name="email" type="email" placeholder="john@example.com" required>
                     </div>
                 </div>
                 
@@ -69,7 +70,7 @@
                         <span class="absolute inset-y-0 left-0 flex items-center pl-3">
                             <i data-feather="phone" class="text-gray-400"></i>
                         </span>
-                        <input class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="phone" type="tel" placeholder="+1 (555) 123-4567">
+                        <input class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="phone" name="phone" type="tel" placeholder="+1 (555) 123-4567" required>
                     </div>
                 </div>
                 
@@ -81,14 +82,14 @@
                         <span class="absolute inset-y-0 left-0 flex items-center pl-3">
                             <i data-feather="tool" class="text-gray-400"></i>
                         </span>
-                        <select class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="skills">
-                            <option disabled selected>Select your skills</option>
-                            <option>Teaching</option>
-                            <option>Medical</option>
-                            <option>Construction</option>
-                            <option>IT Support</option>
-                            <option>Event Planning</option>
-                            <option>Other</option>
+                        <select class="shadow appearance-none border rounded w-full py-2 pl-10 pr-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="skills" name="skills" required>
+                            <option disabled selected value="">Select your skills</option>
+                            <option value="Teaching">Teaching</option>
+                            <option value="Medical">Medical</option>
+                            <option value="Construction">Construction</option>
+                            <option value="IT Support">IT Support</option>
+                            <option value="Event Planning">Event Planning</option>
+                            <option value="Other">Other</option>
                         </select>
                     </div>
                 </div>
@@ -99,34 +100,34 @@
                     </label>
                     <div class="grid grid-cols-2 gap-2">
                         <label class="inline-flex items-center">
-                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary">
+                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary" name="availability[]" value="Weekdays">
                             <span class="ml-2 text-gray-700">Weekdays</span>
                         </label>
                         <label class="inline-flex items-center">
-                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary">
+                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary" name="availability[]" value="Weekends">
                             <span class="ml-2 text-gray-700">Weekends</span>
                         </label>
                         <label class="inline-flex items-center">
-                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary">
+                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary" name="availability[]" value="Mornings">
                             <span class="ml-2 text-gray-700">Mornings</span>
                         </label>
                         <label class="inline-flex items-center">
-                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary">
+                            <input type="checkbox" class="form-checkbox h-5 w-5 text-primary" name="availability[]" value="Evenings">
                             <span class="ml-2 text-gray-700">Evenings</span>
                         </label>
                     </div>
                 </div>
                 
                 <div class="flex items-center justify-between">
-                    <button class="btn-primary font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline w-full transition duration-300" type="button">
-                       <a href="admin_volunteer.html" style="text-decoration: none;">Register as Volunteer</a>
+                    <button class="btn-primary font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline w-full transition duration-300" type="submit">
+                       Register as Volunteer
                     </button>
                 </div>
                 
                 <div class="text-center mt-4">
                     <p class="text-gray-600 text-sm">
                         Already registered? 
-                        <a href="#" class="text-primary font-bold hover:underline">Sign in here</a>
+                        <a href="volunteer_login.php" class="text-primary font-bold hover:underline">Login</a>
                     </p>
                 </div>
             </form>
